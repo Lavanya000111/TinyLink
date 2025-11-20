@@ -1,0 +1,11 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Windows-related folders
+AppData/
+Application Data/
+Cookies/
+Recent/
+Local Settings/
+Temp/
